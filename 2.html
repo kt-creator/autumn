@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>昭和フェスタ2025 in 南山男子部｜ご案内</title>
+<style>
+  :root{
+    --bg:#f7f0e6;
+    --paper:#ffffff;
+    --ink:#2a2a2a;
+    --accent:#e38b3a;        /* オレンジ */
+    --accent-dark:#723e1d;   /* ブラウン */
+    --chip:#fff2e6;          /* 薄オレンジ */
+    --shadow:0 14px 30px rgba(0,0,0,.10);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:linear-gradient(180deg,#e7b17e 0%,#e38b3a 60%,#723e1d 60%,#723e1d 100%);
+    color:#fff;
+    text-align:center;
+    padding:48px 16px 26px;
+  }
+  .hero h1{margin:0;font-size:40px;letter-spacing:.5px}
+  .hero p{margin:6px 0 0}
+
+  /* ---------- LAYOUT ---------- */
+  .content{max-width:1080px;margin:-44px auto 80px;padding:0 18px}
+  .grid{display:grid;gap:22px;grid-template-columns:repeat(12,1fr)}
+  .col-4{grid-column:span 12}
+  @media (min-width:900px){.col-4{grid-column:span 4}}
+
+  /* ---------- CARD ---------- */
+  .card{
+    background:var(--paper);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    padding:18px 18px 20px;
+  }
+  .card-head{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:12px;margin-bottom:10px
+  }
+  .head-left{
+    display:flex;align-items:center;gap:10px;color:var(--accent-dark);
+    font-weight:700;font-size:20px
+  }
+  .price-chip{
+    background:var(--chip);color:#b24e1a;border:1px solid #f0c49d;
+    padding:6px 12px;border-radius:999px;font-weight:700
+  }
+  .badge{
+    background:var(--chip);color:#b24e1a;border:1px solid #f0c49d;
+    padding:4px 10px;border-radius:999px;font-size:12px;margin-left:8px
+  }
+
+  /* ---------- MEDIA (画像エリア統一) ---------- */
+  /* 画像サイズ不揃い対策：固定アスペクト比＋cover＋同一角丸 */
+  .media{
+    position:relative;border-radius:16px;overflow:hidden;
+    background:#fff;border:1px solid #ead9c4;
+    height:220px;               /* 高さを固定（スマホでは縮小） */
+    aspect-ratio: 4 / 3;        /* ブラウザ対応のある環境ではこちらが優先 */
+    margin:8px 0 12px;
+  }
+  .media img{
+    width:100%;height:100%;
+    object-fit:cover;object-position:center;
+    display:block;
+  }
+  @media (max-width:480px){
+    .media{height:180px}
+  }
+
+  /* ---------- TEXT ---------- */
+  ul{margin:0 0 6px 1.2em;padding:0}
+  li{margin:.3em 0}
+  .muted{font-size:12px;color:#7a7a7a}
+
+  /* ---------- TABLES / SCHEDULE ---------- */
+  .section{margin-top:28px}
+  .section h2{margin:0 0 10px;color:var(--accent-dark)}
+  .timeline{width:100%;border-collapse:collapse;border:1px solid #e8d7c1}
+  .timeline th,.timeline td{border:1px solid #e8d7c1;padding:8px 10px;font-size:14px}
+  .timeline th{background:#f4e6d3;color:#402a16}
+  .list{margin:6px 0 0 1.2em}
+  .list li{margin:.25em 0}
+
+  /* Footer */
+  .footer{text-align:center;color:#5a4638;padding:34px 0 46px}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <h1>昭和フェスタ2025</h1>
+    <p>2025年11月16日（日） in 南山男子部　10:00～</p>
+    <p>当日受付・自由参加</p>
+  </header>
+
+  <main class="content">
+    <!-- ===================== ブース案内 ===================== -->
+    <section class="grid">
+      <!-- 水餃子 -->
+      <article class="card col-4">
+        <div class="card-head">
+          <div class="head-left">🥟 水餃子（4個）</div>
+          <div class="price-chip">300円</div>
+        </div>
+        <figure class="media">
+          <!-- 画像はプロジェクト直下に image1.png を配置 -->
+          <img src="image1.png" alt="水餃子ブース">
+        </figure>
+        <ul>
+          <li>大阪王将 ぷるもち水餃子を使用</li>
+          <li>あつあつ提供／数量限定</li>
+        </ul>
+        <p class="muted">写真はイメージです。当日の内容は変更になる場合があります。</p>
+      </article>
+
+      <!-- ドローン体験 -->
+      <article class="card col-4">
+        <div class="card-head">
+          <div class="head-left">🚁 ドローン体験</div>
+          <div class="price-chip">200円</div>
+        </div>
+        <figure class="media">
+          <img src="image2.png" alt="ドローン室内ミニ体験（DJI Neo）">
+        </figure>
+        <ul>
+          <li>おかし4個つき</li>
+          <li>Palm Takeoff &amp; Landing／初心者歓迎</li>
+        </ul>
+        <p class="muted">安全第一でスタッフがサポートします。</p>
+      </article>
+
+      <!-- ミニゲーム -->
+      <article class="card col-4">
+        <div class="card-head">
+          <div class="head-left">🎯 ミニゲーム <span class="badge">輪投げ・ボウリング</span></div>
+          <div class="price-chip">200円</div>
+        </div>
+        <figure class="media">
+          <img src="image3.png" alt="ミニゲーム（輪投げ・ボウリング）">
+        </figure>
+        <ul>
+          <li>おかし4個つき</li>
+          <li>だれでも参加OK</li>
+        </ul>
+      </article>
+
+      <!-- セット券 -->
+      <article class="card col-4">
+        <div class="card-head">
+          <div class="head-left">🎟️ セット券（ドローン＋ミニゲーム）</div>
+          <div class="price-chip">300円</div>
+        </div>
+        <ul>
+          <li>おかし4個つき</li>
+          <li>まとめてお得！</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===================== タイムテーブル ===================== -->
+    <section class="card section">
+      <h2>当日の予定（タイムテーブル案）</h2>
+      <table class="timeline">
+        <thead>
+          <tr><th style="width:120px">時間</th><th>内容</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>10:00</td><td>講座・縁日・模擬店 開始</td></tr>
+          <tr><td>12:00</td><td>講座・進学相談 終了</td></tr>
+          <tr><td>13:00</td><td>オープニング開始（模擬店いったん中断）</td></tr>
+          <tr><td>13:30</td><td>式典（基調報告・来賓挨拶 など）</td></tr>
+          <tr><td>14:30</td><td>式典 終了</td></tr>
+          <tr><td>15:30</td><td>模擬店・講座 終了</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin:14px 0 6px;color:#54351d">講座（10:00〜15:30／13:00〜14:30 中断）</h3>
+      <ol class="list">
+        <li>将棋（南山男子部）</li>
+        <li>ドローン・ボーリング・輪投げ（南山父母懇）</li>
+        <li>段ボールアート（中京父母懇）</li>
+        <li>ジャグリング・皿まわし体験（南山男子部）</li>
+        <li>めだかすくい（南山男子部）</li>
+        <li>お茶体験（南山父母懇 OB）</li>
+      </ol>
+
+      <h3 style="margin:14px 0 6px;color:#54351d">模擬店（10:00〜15:30／13:00〜14:30 中断）</h3>
+      <ol class="list">
+        <li>水餃子（南山父母懇）</li>
+        <li>お好み焼き（中京父母懇）</li>
+        <li>フライドポテト（東海学園父母懇）</li>
+        <li>ポップコーン・みたらし・五平餅・コロッケ・キラキラすくい・あてくじ（瑞穂B）</li>
+        <li>台湾餅・飲み物（天白B）</li>
+        <li>リサイクルバザー（南山父母懇 OB）</li>
+        <li>キッチンカー（おにぎり）</li>
+      </ol>
+
+      <h3 style="margin:14px 0 6px;color:#54351d">私立高校・中学 進学相談会（10:00〜12:00）</h3>
+      <p class="muted">参加：南山・中京・東海学園・高蔵・名古屋・享栄 ほか</p>
+
+      <h3 style="margin:14px 0 6px;color:#54351d">オープニング（13:00〜14:00）</h3>
+      <ol class="list">
+        <li>南山ブラスバンド</li>
+        <li>東海学園ダンス</li>
+        <li>南山奇術部</li>
+        <li>南山小 合唱</li>
+        <li>高フェス 群舞 ほか</li>
+      </ol>
+      <p class="muted">※ 記載の内容は予定です。天候・運営状況により変更になる場合があります。</p>
+    </section>
+
+    <!-- 参加案内 -->
+    <section class="card section">
+      <h2>ご参加方法</h2>
+      <p>当日受付・自由参加です。直接会場へお越しください。</p>
+      <p class="muted">価格・内容は変更になる場合があります。最新情報は当日会場でご確認ください。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>みんなで楽しもう！昭和フェスタ2025</p>
+  </footer>
+</body>
+</html>
